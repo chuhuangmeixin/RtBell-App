@@ -1,0 +1,11 @@
+[package]
+name = "bell_app"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow"] }
+chrono = "0.4"
+cpal = "0.15"
+hound = "3.5"
+rfd = "0.15"
